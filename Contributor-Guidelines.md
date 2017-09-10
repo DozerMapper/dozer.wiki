@@ -1,1 +1,0 @@
-Fix Git line endings as described here http://help.github.com/line-endings/
